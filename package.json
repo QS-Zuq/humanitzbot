@@ -26,7 +26,7 @@
     "changelog:json": "node tools/generate-changelog.js --output CHANGELOG.json --format json"
   },
   "dependencies": {
-    "better-sqlite3": "^12.10.0",
+    "better-sqlite3": "^12.10.1",
     "cookie-parser": "^1.4.7",
     "csrf-csrf": "^4.0.3",
     "discord.js": "^14.25.1",
@@ -34,7 +34,7 @@
     "express": "^5.2.1",
     "express-rate-limit": "^8.3.1",
     "express-session": "^1.19.0",
-    "i18next": "^26.3.0",
+    "i18next": "^26.3.1",
     "ssh2-sftp-client": "^12.1.1",
     "ws": "^8.19.0"
   },
@@ -43,27 +43,27 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@tailwindcss/cli": "^4.2.1",
+    "@tailwindcss/cli": "^4.3.1",
     "@types/better-sqlite3": "^7.6.13",
     "@types/cookie-parser": "^1.4.10",
     "@types/express": "^5.0.6",
     "@types/express-session": "^1.19.0",
-    "@types/node": "^22.19.15",
+    "@types/node": "^22.19.21",
     "@types/ssh2": "^1.15.5",
     "@types/ssh2-sftp-client": "^9.0.6",
     "@types/ws": "^8.18.1",
-    "@typescript-eslint/parser": "^8.60.0",
-    "esbuild": "^0.28.0",
-    "eslint": "^10.4.1",
+    "@typescript-eslint/parser": "^8.61.0",
+    "esbuild": "^0.28.1",
+    "eslint": "^10.5.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.4.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.7",
-    "prettier": "^3.8.1",
+    "prettier": "^3.8.4",
     "tailwindcss": "^4.2.1",
     "tsx": "^4.22.4",
     "typescript": "^6.0.2",
-    "typescript-eslint": "^8.60.0"
+    "typescript-eslint": "^8.61.0"
   },
   "lint-staged": {
     "*.{js,ts}": [
